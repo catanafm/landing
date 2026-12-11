@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>LifeVector Audit</title>
-<meta name="claude:search" content="Landing page for LifeVector, a pilot service that lines up a person's AI chats, sleep, calendar, YouTube, Spotify and spending on one timeline to find what helps or blocks progress toward goals. Includes a fictional sample audit report with charts, a prompt-versus-audit comparison, a free self-audit prompt, a data export guide, privacy rules stating that analysis runs on the visitor's own device and the data never reaches the team, a data safety section with five rules for keeping export archives safe (own password-protected computer, disk encryption, no cloud-synced folders, never send the archive to anyone, delete it after import), and a pilot sign-up form that copies the answer. Romanian and Russian versions; looks like a soft peach poster with a white report sheet pinned on it, coral and sun-yellow accents.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Cpath%20d='M6%2030%20L14%2023%20L21%2027%20L31%2012'%20fill='none'%20stroke='%230b7285'%20stroke-width='3.4'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3Ccircle%20cx='6'%20cy='30'%20r='3.6'%20fill='%23ff7a59'/%3E%3Ccircle%20cx='14'%20cy='23'%20r='3.6'%20fill='%23ff7a59'/%3E%3Ccircle%20cx='21'%20cy='27'%20r='3.6'%20fill='%23ff7a59'/%3E%3Ccircle%20cx='32'%20cy='11'%20r='6'%20fill='%23ffd23f'%20stroke='%230d2b3e'%20stroke-width='2.4'/%3E%3C/svg%3E">
+<title>Pastlight</title>
+<meta name="claude:search" content="Landing page for Pastlight, a pilot service that lines up a person's AI chats, sleep, calendar, YouTube, Spotify and spending on one timeline to find what helps or blocks progress toward goals. Includes a fictional sample audit report with charts, a prompt-versus-audit comparison, a free self-audit prompt, a data export guide, privacy rules stating that analysis runs on the visitor's own device and the data never reaches the team, a data safety section with five rules for keeping export archives safe (own password-protected computer, disk encryption, no cloud-synced folders, never send the archive to anyone, delete it after import), and a pilot sign-up form that copies the answer. Romanian and Russian versions; light aqua page with a white report sheet, coral and sun-yellow accents, deep-blue ink.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
@@ -13,10 +14,11 @@
 /* VOICE lively, warm landing for a self-knowledge service that stays evidence-first
    IDEA a soft peach poster with your life report pinned on it: printed sheets with hard offset shadows, like a riso zine
    PICTURE one fictional year as six data streams on a white sheet over a coral field, pattern weeks lit in sun yellow
-   COLOUR peach #ffd9c7 field, coral #ee6a4c marks, plum ink #23122f, sun #ffd23f highlights, white; night: deep plum ground, berry field
+   COLOUR «sun in water»: light aqua #cdeee9 field, coral #ff7a59 marks, deep blue ink #0d2b3e, teal #0b7285 links and primary buttons, sun #ffd23f highlights, white; night: deep sea ground, dark teal field
    TYPE Unbounded 600 titles, Manrope text
    LAYOUT peach first screen: title left, lead and buttons right, report sheet full width beneath; phone: title, sheet, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#160c20);--ink:light-dark(#23122f,#fbeef2);--mute:light-dark(#6a5b76,#bba9c6);--rule:light-dark(#ecdfe6,#34233f);--panel:light-dark(#fff1e8,#1f1229);--card:light-dark(#ffffff,#22142f);--coral:light-dark(#ee6a4c,#f07a5e);--u:light-dark(#cf3a19,#ff8e74);--uband:light-dark(#ffe9a6,#4a3a12);--sun:light-dark(#ffd23f,#ffd84f);--g:light-dark(#d2c4da,#5b4869);--hero:light-dark(#ffd9c7,#3b1c2c);--heroink:light-dark(#23122f,#fde9ee);--deep:light-dark(#2b1640,#2c1742);--sh:light-dark(#23122f,#000000)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1d27);--ink:light-dark(#0d2b3e,#e6f5f3);--mute:light-dark(#4f6672,#9db6bd);--rule:light-dark(#d8ebe8,#1c3642);--panel:light-dark(#effaf8,#0e2733);--card:light-dark(#ffffff,#102c39);--coral:light-dark(#ff7a59,#ff8a6c);--u:light-dark(#0b7285,#4fc3cc);--on-u:light-dark(#ffffff,#0a1d27);--uband:light-dark(#fff0b3,#3a3410);--sun:light-dark(#ffd23f,#ffd84f);--g:light-dark(#bfdcd8,#2b4d59);--hero:light-dark(#cdeee9,#0e3441);--heroink:light-dark(#0d2b3e,#e3f6f3);--deep:light-dark(#0b3b52,#072b3b);--sh:light-dark(#0d2b3e,#000000)}
+[hidden]{display:none!important}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -51,7 +53,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-top:18p
 .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font:700 15.5px Manrope,sans-serif;text-decoration:none;border:2px solid var(--sh);cursor:pointer;box-shadow:3px 3px 0 var(--sh)}
 .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sh)}
-.btn.p{background:var(--coral);color:#23122f}
+.btn.p{background:var(--u);color:var(--on-u)}
 .btn.s{background:var(--card);color:var(--ink)}
 .heroband .btn.p{background:var(--heroink);color:var(--hero);border-color:var(--heroink)}
 .heroband .btn.s{background:transparent;color:var(--heroink);border-color:var(--heroink);box-shadow:3px 3px 0 var(--heroink)}
@@ -90,7 +92,7 @@ pre{margin:0;padding:18px 20px;background:var(--card);border:2px dashed color-mi
 .cov td,.cov th{font-size:15px}
 .find{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:20px 48px;padding:34px 0;border-bottom:1px solid var(--rule)}
 .find h3{margin-bottom:12px}
-.find .k{display:inline-block;font:800 13px Manrope,sans-serif;background:var(--sun);color:#23122f;padding:3px 11px;border-radius:99px;margin-bottom:10px}
+.find .k{display:inline-block;font:800 13px Manrope,sans-serif;background:var(--sun);color:#0d2b3e;padding:3px 11px;border-radius:99px;margin-bottom:10px}
 dl{margin:0;font-size:15px;border-left:3px solid var(--coral);padding-left:18px}
 dt{font-weight:800;margin-top:12px}
 dt:first-child{margin-top:0}
@@ -117,7 +119,7 @@ li::marker{color:var(--coral)}
 .pr h3{font-size:19px;margin-bottom:6px}
 .safe{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s}
 .safe>li{counter-increment:s;margin:0;background:var(--card);border:2px solid var(--sh);border-radius:12px;padding:18px 20px;box-shadow:5px 5px 0 var(--coral)}
-.safe>li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--coral);color:#23122f;font:600 16px Unbounded,'Arial Black',sans-serif;margin-bottom:10px}
+.safe>li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--u);color:var(--on-u);font:600 16px Unbounded,'Arial Black',sans-serif;margin-bottom:10px}
 .safe>li.more{border-style:dashed;box-shadow:none;background:transparent}
 .safe>li.more::before{content:'→'}
 .safe h3{font-size:19px;margin-bottom:6px}
@@ -129,7 +131,7 @@ li::marker{color:var(--coral)}
 .opts{margin-top:22px;display:grid;gap:14px}
 .opts div{border-top:1px solid rgba(255,255,255,.3);padding-top:12px}
 .opts b{font-size:17px;color:var(--coral)}
-form{background:var(--card);color:var(--ink);border:2px solid #000;border-radius:14px;padding:clamp(18px,3vw,30px);display:grid;gap:18px;box-shadow:8px 8px 0 var(--coral)}
+form{background:var(--card);color:var(--ink);border:2px solid var(--sh);border-radius:14px;padding:clamp(18px,3vw,30px);display:grid;gap:18px;box-shadow:8px 8px 0 var(--coral)}
 fieldset{border:0;margin:0;padding:0}
 legend,label.t{font-weight:800;font-size:15.5px;margin-bottom:8px;display:block;padding:0}
 .ch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px}
@@ -158,7 +160,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <header class="band heroband" style="padding-block:0">
 <div class="wrap">
 <nav>
-<a class="brand" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 20 L10 13 L14 16 L22 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 5.5 L22.5 5.5 L22.5 11.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>LifeVector</a>
+<a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L14 23 L21 27 L31 12" style="fill:none;stroke:var(--u)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="30" r="3" style="fill:var(--coral)"/><circle cx="14" cy="23" r="3" style="fill:var(--coral)"/><circle cx="21" cy="27" r="3" style="fill:var(--coral)"/><circle cx="32" cy="11" r="5.5" style="fill:var(--sun);stroke:var(--heroink)" stroke-width="2"/></svg>Pastlight</a>
 <div class="links">
 <a href="#exemplu"><span class="ro">Raport-exemplu</span><span class="ru">Пример отчёта</span></a>
 <a href="#prompt"><span class="ro">Prompt sau audit</span><span class="ru">Промпт или аудит</span></a>
@@ -178,8 +180,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div class="hero">
 <h1><span class="ro">Datele tale lucrează deja pentru algoritmi. Fă-le să lucreze pentru tine.</span><span class="ru">Ваши данные уже помогают алгоритмам. Пусть они начнут помогать и вам.</span></h1>
 <div>
-<p class="lead ro">LifeVector pune pe aceeași axă a timpului conversațiile tale cu AI, somnul, calendarul, YouTube, Spotify și cheltuielile. Apoi găsește ce te ajută să avansezi spre obiectivele tale și ce te frânează. Fiecare concluzie vine cu dovezi și contraexemple.</p>
-<p class="lead ru">LifeVector выстраивает на одной оси времени ваши разговоры с ИИ, сон, календарь, YouTube, Spotify и расходы. И находит, что помогает вам двигаться к целям, а что тормозит. Каждый вывод подкреплён доказательствами и контрпримерами.</p>
+<p class="lead ro">Pastlight pune pe aceeași axă a timpului conversațiile tale cu AI, somnul, calendarul, YouTube, Spotify și cheltuielile. Apoi găsește ce te ajută să avansezi spre obiectivele tale și ce te frânează. Fiecare concluzie vine cu dovezi și contraexemple.</p>
+<p class="lead ru">Pastlight выстраивает на одной оси времени ваши разговоры с ИИ, сон, календарь, YouTube, Spotify и расходы. И находит, что помогает вам двигаться к целям, а что тормозит. Каждый вывод подкреплён доказательствами и контрпримерами.</p>
 <div class="btns">
 <a class="btn p" href="#exemplu"><span class="ro">Vezi raportul-exemplu</span><span class="ru">Посмотреть пример отчёта</span></a>
 <a class="btn s" href="#pilot"><span class="ro">Intră în pilot</span><span class="ru">Попасть в пилот</span></a>
@@ -205,7 +207,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </div>
 <div class="scroll">
 <table class="vs stack">
-<thead><tr><th></th><th><span class="ro">Un prompt în ChatGPT</span><span class="ru">Промпт в ChatGPT</span></th><th><span class="ro">Auditul LifeVector</span><span class="ru">Аудит LifeVector</span></th></tr></thead>
+<thead><tr><th></th><th><span class="ro">Un prompt în ChatGPT</span><span class="ru">Промпт в ChatGPT</span></th><th><span class="ro">Auditul Pastlight</span><span class="ru">Аудит Pastlight</span></th></tr></thead>
 <tbody>
 <tr><td><span class="ro">Ce vede</span><span class="ru">Что видит</span></td><td><span class="ro">Memoria unui singur asistent: un rezumat, nu doi ani de conversații</span><span class="ru">Память одного ассистента: краткую сводку, а не два года переписки</span></td><td><span class="ro">Istoricul complet din sursele alese de tine</span><span class="ru">Полную историю из выбранных вами источников</span></td></tr>
 <tr><td><span class="ro">Numără</span><span class="ru">Считает</span></td><td><span class="ro">Nu: nu știe de câte ori, cât timp, în ce săptămâni</span><span class="ru">Нет: не знает, сколько раз, как долго, в какие недели</span></td><td><span class="ro">Frecvențe, schimbări de la lună la lună, lipsuri în date</span><span class="ru">Частоты, изменения по месяцам, пропуски в данных</span></td></tr>
@@ -381,8 +383,8 @@ Fără sfaturi generale.</pre>
 </div>
 <div class="steps">
 <div><h3><span class="ro">Descarci exporturile</span><span class="ru">Скачиваете экспорты</span></h3><p class="ro">Pe calculatorul tău, cu ghidul pas cu pas: 20–40 de minute de lucru. Unele exporturi sosesc în câteva zile.</p><p class="ru">На свой компьютер, по пошаговой инструкции: 20–40 минут работы. Некоторые экспорты приходят через несколько дней.</p></div>
-<div><h3><span class="ro">Rulezi analiza la tine</span><span class="ru">Запускаете анализ у себя</span></h3><p class="ro">Deschizi LifeVector în browser și alegi fișierele. Analiza merge și fără internet. Nimic nu se trimite nicăieri.</p><p class="ru">Открываете LifeVector в браузере и выбираете файлы. Анализ работает и без интернета. Ничего никуда не отправляется.</p></div>
-<div><h3><span class="ro">Primești raportul</span><span class="ru">Получаете отчёт</span></h3><p class="ro">3–5 descoperiri verificate, fiecare cu un test de 2 săptămâni. Pentru interpretare, LifeVector pregătește un pachet de context pe care îl citești integral și îl lipești, dacă vrei, în propriul ChatGPT sau Claude.</p><p class="ru">3–5 проверенных находок, у каждой тест на 2 недели. Для интерпретации LifeVector собирает пакет контекста: вы читаете его целиком и, если хотите, сами вставляете в свой ChatGPT или Claude.</p></div>
+<div><h3><span class="ro">Rulezi analiza la tine</span><span class="ru">Запускаете анализ у себя</span></h3><p class="ro">Deschizi Pastlight în browser și alegi fișierele. Analiza merge și fără internet. Nimic nu se trimite nicăieri.</p><p class="ru">Открываете Pastlight в браузере и выбираете файлы. Анализ работает и без интернета. Ничего никуда не отправляется.</p></div>
+<div><h3><span class="ro">Primești raportul</span><span class="ru">Получаете отчёт</span></h3><p class="ro">3–5 descoperiri verificate, fiecare cu un test de 2 săptămâni. Pentru interpretare, Pastlight pregătește un pachet de context pe care îl citești integral și îl lipești, dacă vrei, în propriul ChatGPT sau Claude.</p><p class="ru">3–5 проверенных находок, у каждой тест на 2 недели. Для интерпретации Pastlight собирает пакет контекста: вы читаете его целиком и, если хотите, сами вставляете в свой ChatGPT или Claude.</p></div>
 </div>
 <div class="scroll">
 <table class="src stack">
@@ -409,7 +411,7 @@ Fără sfaturi generale.</pre>
 <div><h3><span class="ro">Nu le vedem</span><span class="ru">Мы их не видим</span></h3><p class="ro">Analiza rulează în browserul tău. Fișierele nu ajung la noi și nu le stocăm nicăieri.</p><p class="ru">Анализ работает в вашем браузере. Файлы к нам не попадают, и мы нигде их не храним.</p></div>
 <div><h3><span class="ro">Verifici singur(ă)</span><span class="ru">Проверьте сами</span></h3><p class="ro">Oprește Wi‑Fi-ul: calculele și descoperirile merg la fel. Internetul îți trebuie doar dacă vrei, la final, ca AI-ul tău să comenteze rezultatul.</p><p class="ru">Выключите Wi‑Fi: расчёты и находки работают так же. Интернет нужен, только если в конце вы сами захотите, чтобы ваш ИИ прокомментировал результат.</p></div>
 <div><h3><span class="ro">Vezi tot ce pleacă</span><span class="ru">Вы видите всё, что уходит</span></h3><p class="ro">Dacă vrei interpretarea unui AI, citești integral pachetul de context și îl trimiți tu, din contul tău. Adresele de e-mail, telefoanele, sumele și numerele de card sau de cont sunt ascunse automat, iar numele, după lista ta.</p><p class="ru">Если хотите интерпретацию от ИИ, вы читаете пакет контекста целиком и отправляете его сами, из своего аккаунта. Почты, телефоны, суммы и номера карт и счетов скрываются автоматически, а имена — по вашему списку.</p></div>
-<div><h3><span class="ro">Nu te sunăm niciodată</span><span class="ru">Мы никогда не звоним</span></h3><p class="ro">LifeVector nu sună și nu cere niciodată fișiere, coduri sau parole. Dacă cineva o face în numele nostru, e o fraudă.</p><p class="ru">LifeVector не звонит и никогда не просит файлы, коды или пароли. Если кто-то делает это от нашего имени, это мошенничество.</p></div>
+<div><h3><span class="ro">Nu te sunăm niciodată</span><span class="ru">Мы никогда не звоним</span></h3><p class="ro">Pastlight nu sună și nu cere niciodată fișiere, coduri sau parole. Dacă cineva o face în numele nostru, e o fraudă.</p><p class="ru">Pastlight не звонит и никогда не просит файлы, коды или пароли. Если кто-то делает это от нашего имени, это мошенничество.</p></div>
 <div><h3><span class="ro">Fără diagnostice</span><span class="ru">Без диагнозов</span></h3><p class="ro">Nu evaluăm personalitatea. Raportul arată tipare, nu verdicte.</p><p class="ru">Мы не оцениваем личность. Отчёт показывает закономерности, а не вердикты.</p></div>
 <div><h3><span class="ro">Trecutul e dovadă, nu destin</span><span class="ru">Прошлое — доказательство, а не приговор</span></h3><p class="ro">Orice concluzie poate fi contestată. Decizia îți aparține.</p><p class="ru">Любой вывод можно оспорить. Решение за вами.</p></div>
 </div>
@@ -483,13 +485,13 @@ Fără sfaturi generale.</pre>
 <details><summary><span class="ro">Este terapie sau coaching?</span><span class="ru">Это терапия или коучинг?</span></summary><p class="ro">Nu. Nu punem diagnostice și nu dăm verdicte despre personalitate. Raportul poate fi un bun punct de plecare pentru discuția cu mentorul, coach-ul sau psihologul tău.</p><p class="ru">Нет. Мы не ставим диагнозов и не выносим вердиктов о личности. Отчёт может стать хорошей отправной точкой для разговора с вашим ментором, коучем или психологом.</p></details>
 <details><summary><span class="ro">Cât durează?</span><span class="ru">Сколько это занимает?</span></summary><p class="ro">Descărcarea: 20–40 de minute de lucru, unele exporturi sosesc în câteva zile. Analiza pe calculatorul tău: câteva minute. Discuția: 45 de minute, când îți convine.</p><p class="ru">Скачивание: 20–40 минут работы, некоторые экспорты приходят через несколько дней. Анализ на вашем компьютере: несколько минут. Разговор: 45 минут в удобное время.</p></details>
 <details><summary><span class="ro">Unde ajung datele mele?</span><span class="ru">Куда попадают мои данные?</span></summary><p class="ro">Nicăieri. Rămân pe calculatorul tău: noi nu le primim și nu le stocăm. După analiză îți recomandăm să ștergi arhiva de export din Descărcări.</p><p class="ru">Никуда. Они остаются на вашем компьютере: мы их не получаем и не храним. После анализа советуем удалить архив экспорта из «Загрузок».</p></details>
-<details><summary><span class="ro">Ce fac dacă mă sună cineva «de la LifeVector»?</span><span class="ru">Что делать, если мне звонят «из LifeVector»?</span></summary><p class="ro">Închide. Nu sunăm niciodată și nu cerem fișiere, coduri sau parole. Nu avem datele tale, deci nu avem ce să-ți cerem.</p><p class="ru">Положите трубку. Мы никогда не звоним и не просим файлы, коды или пароли. У нас нет ваших данных, поэтому просить нам нечего.</p></details>
+<details><summary><span class="ro">Ce fac dacă mă sună cineva «de la Pastlight»?</span><span class="ru">Что делать, если мне звонят «из Pastlight»?</span></summary><p class="ro">Închide. Nu sunăm niciodată și nu cerem fișiere, coduri sau parole. Nu avem datele tale, deci nu avem ce să-ți cerem.</p><p class="ru">Положите трубку. Мы никогда не звоним и не просим файлы, коды или пароли. У нас нет ваших данных, поэтому просить нам нечего.</p></details>
 </div>
 </section>
 </main>
 
 <footer class="band" style="padding-block:24px">
-<div class="wrap"><span>LifeVector</span><span class="ro">Prototip de cercetare, 2026</span><span class="ru">Исследовательский прототип, 2026</span></div>
+<div class="wrap"><span>Pastlight</span><span class="ro">Prototip de cercetare, 2026</span><span class="ru">Исследовательский прототип, 2026</span></div>
 </footer>
 
 <script>
@@ -515,7 +517,7 @@ gLate:'Săptămâni cu ≥3 nopți târzii',gRest:'Celelalte săptămâni',gHeav
 copied:'Copiat.',copyFail:'Nu s-a putut copia. Selectează textul și copiază-l manual.',pick:'Alege o variantă mai sus.',sent:'Copiat. Trimite-l acum în conversația cu persoana care ți-a dat linkul.',
 src:['ChatGPT, Claude sau Gemini','Ceas sau brățară','Calendar','YouTube','Spotify','Bancă','Browser','TikTok'],
 opts:['Lista de așteptare','Pilot gratuit, descarc 2 surse și rulez analiza săptămâna aceasta','Rezervare la 25 €'],
-sum:['LifeVector, răspuns la pilot','Nume','Varianta','Surse','Întrebare']},
+sum:['Pastlight, răspuns la pilot','Nume','Varianta','Surse','Întrebare']},
 ru:{h:' ч',min:' мин',vac:'отпуск',months:['дек','янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя'],
 lanes:['Сессии над главной целью (ChatGPT, Календарь)','Ночи с YouTube после 00:30','Сон, медиана за неделю (Apple Watch)','Часы встреч (Календарь)','Доставка еды, леи (банк)','Тренировки (Apple Watch)'],
 short:['Цель','YouTube ночью','Сон','Встречи','Доставка, леи','Спорт'],
@@ -524,7 +526,7 @@ gLate:'Недели с ≥3 поздними ночами',gRest:'Остальн
 copied:'Скопировано.',copyFail:'Не удалось скопировать. Выделите текст и скопируйте вручную.',pick:'Выберите вариант выше.',sent:'Скопировано. Отправьте это в переписку с человеком, который прислал ссылку.',
 src:['ChatGPT, Claude или Gemini','Часы или браслет','Календарь','YouTube','Spotify','Банк','Браузер','TikTok'],
 opts:['Лист ожидания','Бесплатный пилот, скачаю 2 источника и запущу анализ на этой неделе','Бронь за 25 €'],
-sum:['LifeVector, ответ на пилот','Имя','Вариант','Источники','Вопрос']}
+sum:['Pastlight, ответ на пилот','Имя','Вариант','Источники','Вопрос']}
 };
 let lang='ro';
 try{const s=localStorage.getItem('lv-lang');if(s==='ru'||s==='ro')lang=s}catch(e){}
